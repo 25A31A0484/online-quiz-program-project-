@@ -15,15 +15,12 @@ struct Question {
 
 // Question bank (from Member 1)
 extern struct Question questionBank[5];
-
 int main() {
     int totalQuestions = 5;
     int used[5] = {0};
     int score = 0;
     int userAnswer;
-
     srand(time(0));
-
     printf("===== ONLINE QUIZ TEST =====\n");
 
     for (int i = 0; i < totalQuestions; i++) {
